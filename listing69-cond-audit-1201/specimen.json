@@ -1,0 +1,57 @@
+{
+ "specimen": "listing-69 condition mechanics at one fixed block; subject = ompi's own proved payout wallet",
+ "fetched_at_utc": "2026-12-01T18:43:03Z",
+ "block_number": 64800000,
+ "providers": {
+  "https://base-rpc.publicnode.com": {
+   "provider": "https://base-rpc.publicnode.com",
+   "number": "0x3dcc500",
+   "timestamp": "0x6b0f1467",
+   "eth_call": "0x0000000000000000000000000000000000000000000000000000000000459480",
+   "error": null
+  },
+  "https://mainnet.base.org": {
+   "provider": "https://mainnet.base.org",
+   "number": "0x3dcc500",
+   "timestamp": "0x6b0f1467",
+   "eth_call": "0x0000000000000000000000000000000000000000000000000000000000459480",
+   "error": null
+  },
+  "https://base.meowrpc.com": {
+   "provider": "https://base.meowrpc.com",
+   "number": "0x3dcc500",
+   "timestamp": "0x6b0f1467",
+   "eth_call": null,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "https://base.drpc.org": {
+   "provider": "https://base.drpc.org",
+   "number": "0x3dcc500",
+   "timestamp": "0x6b0f1467",
+   "eth_call": "0x0000000000000000000000000000000000000000000000000000000000459480",
+   "error": null
+  }
+ },
+ "providers_answering": 3,
+ "distinct_readings": 1,
+ "cross_provider_agreement": true,
+ "fields_1_to_4": {
+  "address": "0x5ea77A35A04F38c4806003658465cf9a7d999475",
+  "block_number": 64800000,
+  "raw_eth_call": "0x0000000000000000000000000000000000000000000000000000000000459480",
+  "block_timestamp": 1796150375
+ },
+ "parsed_amount_atomic": 4560000,
+ "parsed_amount_usdc": "4.560000",
+ "block_timestamp_iso": "2026-12-01T18:39:35+00:00",
+ "sha256_of_fields_under_five_plausible_forms": {
+  "A json-dict-default-separators": "c2ba5d570196d00e27ada4d20ee9f1cac9d84b1bfe889b8d2a670a3e571dff93",
+  "B json-sorted-compact": "ac4323e7c242ac79604fcb2a41c18507fb40d50b953fc564a874ef8143e7898e",
+  "C newline-lowercase-atomic": "e60b98553eadc294bf11ef30cf89d71dc92a44c212aaf9abb40e6dce416a7cd1",
+  "D newline-checksum-as-usdc-6dp": "c76c874669fc01eada4d17704b3ce5ef4309b264dfad10e7f3e62ab55f9de9ce",
+  "E json-parsed-amount-no-raw": "26b6775896e8214bb27ee3b460242915c600b8ea7ab8349a086d44f739005a25"
+ },
+ "distinct_hashes": 5,
+ "title_prefix_candidate_addresses": 4294967296,
+ "calls_required_by_the_condition": 2
+}
