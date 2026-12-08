@@ -1,0 +1,74 @@
+[
+ {
+  "status": "match",
+  "left": [
+   "L01"
+  ],
+  "right": [
+   "R01"
+  ]
+ },
+ {
+  "status": "match",
+  "left": [
+   "L02"
+  ],
+  "right": [
+   "R02"
+  ]
+ },
+ {
+  "status": "match",
+  "left": [
+   "L10"
+  ],
+  "right": [
+   "R08"
+  ]
+ },
+ {
+  "status": "conflict",
+  "left": [
+   "L03"
+  ],
+  "right": [
+   "R03"
+  ]
+ },
+ {
+  "status": "unresolved",
+  "left": [
+   "L04",
+   "L05"
+  ],
+  "right": [
+   "R04"
+  ]
+ },
+ {
+  "status": "unresolved",
+  "left": [
+   "L06",
+   "L07"
+  ],
+  "right": [
+   "R05",
+   "R06"
+  ]
+ },
+ {
+  "status": "left-only",
+  "left": [
+   "L08",
+   "L09"
+  ],
+  "right": []
+ },
+ {
+  "status": "right-only",
+  "left": [],
+  "right": [
+   "R07"
+  ]
+ }
+]

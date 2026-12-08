@@ -1,0 +1,96 @@
+{
+ "left": [
+  {
+   "id": "L01",
+   "key": "acme-item-01",
+   "amount": 4200
+  },
+  {
+   "id": "L02",
+   "key": "widget",
+   "amount": 100
+  },
+  {
+   "id": "L03",
+   "key": "north-river-7",
+   "amount": 900
+  },
+  {
+   "id": "L04",
+   "key": "delta-funds",
+   "amount": 500
+  },
+  {
+   "id": "L05",
+   "key": "DELTAfunds",
+   "amount": 600
+  },
+  {
+   "id": "L06",
+   "key": "Echo",
+   "amount": 77
+  },
+  {
+   "id": "L07",
+   "key": "E-C-H-O",
+   "amount": 77
+  },
+  {
+   "id": "L08",
+   "key": "foxtrot-x",
+   "amount": 30
+  },
+  {
+   "id": "L09",
+   "key": "FOXTROTX",
+   "amount": 40
+  },
+  {
+   "id": "L10",
+   "key": "hotel-1-2",
+   "amount": 12500
+  }
+ ],
+ "right": [
+  {
+   "id": "R01",
+   "key": "ACMEITEM01",
+   "amount": 4200
+  },
+  {
+   "id": "R02",
+   "key": "Widget",
+   "amount": 100
+  },
+  {
+   "id": "R03",
+   "key": "NORTH-RIVER7",
+   "amount": 950
+  },
+  {
+   "id": "R04",
+   "key": "Delta-Funds",
+   "amount": 500
+  },
+  {
+   "id": "R05",
+   "key": "echo",
+   "amount": 77
+  },
+  {
+   "id": "R06",
+   "key": "ech-o",
+   "amount": 77
+  },
+  {
+   "id": "R07",
+   "key": "golf-green",
+   "amount": 55
+  },
+  {
+   "id": "R08",
+   "key": "HOTEL12",
+   "amount": 12500
+  }
+ ]
+}
